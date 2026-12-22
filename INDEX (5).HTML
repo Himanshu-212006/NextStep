@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextStep - Educational Platform</title>
+    <link rel="stylesheet" href="">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>NextStep</h2>
+            </div>
+
+            
+
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <button class="nav-link" data-page="home">Home</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" data-page="about">About</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" data-page="services">Services</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" data-page="contact">Contact</button>
+                </li>
+                <!-- <li class="nav-item">
+                    <button class="nav-link nav-link--disabled" data-page="dashboard" disabled>Dashboard</button>
+                </li> -->
+                <li class="nav-item">
+                    <button class="nav-link login-btn" data-page="login">Login</button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <!-- <main class="main-content">
+        </nav> -->
+
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="notification-drawer">
+            <div class="notification-content">
+                <span>Admissions for the 2025-2026 academic year are now open.</span>
+                <span>Mid-term examinations for all departments will be held from October 15th to October 25th.</span>
+                <span>The annual college fest, 'Utsav', will be held in the first week of December.</span>
+                <span>New courses in Data Science and Artificial Intelligence are now available for enrollment.</span>
+                <span>New courses in Data Science and Artificial Intelligence are now available for enrollment Lorem, ipsum dolor sit amet consectetur adipisicing elit. Architecto, ullam saepe? Fugit quam at nobis! Quam at facilis consectetur ut consequuntur perferendis illo dicta beatae et fugiat! Earum dolores reiciendis magnam nostrum cumque est repudiandae dolorem dignissimos, modi amet. Ratione enim nulla consequuntur assumenda porro quis quas qui temporibus tenetur? Qui, tempore! Veniam, molestiae dolor!.</span>
+            </div>
+        </div>
+
+        <!-- Home Page -->
+        <div id="home" class="page active">
+            <div class="hero-section">
+                <h1>Welcome to NextStep</h1>
+                <p>Your trusted educational platform for academic and career guidance</p>
+                <div class="hero-content">
+                    <h2>Empowering Students</h2>
+                    <p>Navigate your educational journey with expert guidance on stream selection, career planning,
+                        entrance exams, and college admissions.</p>
+                    <div class="feature-grid">
+                        <div class="feature-card">
+                            <h3>🎯 Stream Selection</h3>
+                            <p>Choose the right academic path based on your interests and aptitude</p>
+                        </div>
+                        <div class="feature-card">
+                            <h3>🗺️ Career Roadmap</h3>
+                            <p>Get clear pathways from your course to your dream career</p>
+                        </div>
+                        <div class="feature-card">
+                            <h3>📚 Entrance Exams</h3>
+                            <p>Complete preparation guide for college entrance examinations</p>
+                        </div>
+                        <div class="feature-card">
+                            <h3>📊 College Cutoffs</h3>
+                            <p>Access historical cutoff data for informed decision making</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Page -->
+        <div id="about" class="page">
+            <div class="container">
+                <h1>About NextStep</h1>
+                <div class="about-content">
+                    <p>NextStep is a comprehensive educational platform designed to help students make informed
+                        decisions about their academic and career paths. We provide expert guidance, data-driven
+                        insights, and personalized recommendations to ensure students choose the right direction for
+                        their future.</p>
+
+                    <h2>Our Mission</h2>
+                    <p>To democratize access to quality educational counseling and career guidance, empowering students
+                        to make informed decisions about their academic journey and professional aspirations.</p>
+
+                    <h2>Why Choose NextStep?</h2>
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <h3>Data-Driven Insights</h3>
+                            <p>Make decisions based on comprehensive data and analytics</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h3>Personalized Approach</h3>
+                            <p>Tailored recommendations based on individual interests and goals</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h3>Comprehensive Resources</h3>
+                            <p>All-in-one platform for academic and career planning needs</p>
+                        </div>
+                        <div class="benefit-card">
+                        <h3>Shortlist Your favourite</h3>
+                            <p>access college and courses you saved on your dashboard, share them to your friends.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Services Page -->
+        <div id="services" class="page">
+            <div class="container">
+                <h1>Our Services</h1>
+                <p class="services-intro">Explore our comprehensive educational services designed to guide you through
+                    every step of your academic journey.</p>
+
+                <div class="services-tabs">
+                    <div class="tab-buttons">
+                        <button class="tab-btn" data-tab="career-roadmap">Career Roadmap</button>
+                        <button class="tab-btn active" data-tab="stream-selection">Stream Selection</button>
+                        <button class="tab-btn" data-tab="entrance-exams">Entrance Exams</button>
+                        <button class="tab-btn" data-tab="college-cutoffs">College Counseling</button>
+                    </div>
+
+                    <div class="tab-content">
+                        <!-- Stream Selection Tab -->
+                        <div id="stream-selection" class="tab-panel active">
+                            <h2>Stream Selection Based on Interest</h2>
+                            <p>Discover the perfect academic stream that aligns with your interests and career goals.
+                                Our comprehensive assessment helps you choose between Science, Commerce, Arts, and
+                                specialized streams.</p>
+                            <div class="features-list">
+                                <div class="feature-item">
+                                    <h4>Interest-based Assessment Quiz</h4>
+                                    <p>Take our scientifically designed quiz to identify your core interests and
+                                        strengths</p>
+                                </div>
+                                <!-- ADD THE NEW CODE STARTING HERE -->
+                                <div class="subjects-container">
+                                    <h3>Select Your Subjects of Interest</h3>
+                                    <p>Choose the subjects you enjoy the most to get a personalized stream
+                                        recommendation.</p>
+                                    <div class="subjects-grid">
+                                        <label class="subject-checkbox">
+                                            <input type="checkbox" name="subject" value="physics">
+                                            <span class="checkbox-label-text">Physics</span>
+                                        </label>
+                                        <label class="subject-checkbox">
+                                            <input type="checkbox" name="subject" value="chemistry">
+                                            <span class="checkbox-label-text">Chemistry</span>
+                                        </label>
+                                        <label class="subject-checkbox">
+                                            <input type="checkbox" name="subject" value="mathematics">
+                                            <span class="checkbox-label-text">Mathematics</span>
+                                        </label>
+                                        <label class="subject-checkbox">
+                                            <input type="checkbox" name="subject" value="biology">
+                                            <span class="checkbox-label-text">Biology</span>
+                                        </label>
+                                        <label class="subject-checkbox">
+                                            <input type="checkbox" name="subject" value="computer-science">
+                                            <span class="checkbox-label-text">Computer Science</span>
+                                        </label>
+                                        <label class="subject-checkbox">
+                                            <input type="checkbox" name="subject" value="accounts">
+                                            <span class="checkbox-label-text">Accounts</span>
+                                        </label>
+                                        <label class="subject-checkbox">
+                                            <input type="checkbox" name="subject" value="economics">
+                                            <span class="checkbox-label-text">Economics</span>
+                                        </label>
+                                        <label class="subject-checkbox">
+                                            <input type="checkbox" name="subject" value="business-studies">
+                                            <span class="checkbox-label-text">Business Studies</span>
+                                        </label>
+                                        <label class="subject-checkbox">
+                                            <input type="checkbox" name="subject" value="history">
+                                            <span class="checkbox-label-text">History</span>
+                                        </label>
+                                        <label class="subject-checkbox">
+                                            <input type="checkbox" name="subject" value="political-science">
+                                            <span class="checkbox-label-text">Political Science</span>
+                                        </label>
+                                        <label class="subject-checkbox">
+                                            <input type="checkbox" name="subject" value="geography">
+                                            <span class="checkbox-label-text">Geography</span>
+                                        </label>
+                                        <label class="subject-checkbox">
+                                            <input type="checkbox" name="subject" value="sociology">
+                                            <span class="checkbox-label-text">Sociology</span>
+                                        </label>
+                                    </div>
+                                    <button id="find-stream-btn" class="submit-btn">Find My Stream</button>
+                                </div>
+                                <!-- END OF NEW CODE -->
+
+                                <div class="feature-item">
+                                    <h4>Personality and Aptitude Analysis</h4>
+                                    <p>Understand your personality type and natural aptitudes for different subjects</p>
+                                </div>
+                                <div class="feature-item">
+                                    <h4>Stream Comparison Charts</h4>
+                                    <p>Compare different streams with detailed subject combinations and requirements</p>
+                                </div>
+                                <div class="feature-item">
+                                    <h4>Career Prospects for Each Stream</h4>
+                                    <p>Explore future career opportunities available in each academic stream</p>
+                                </div>
+                                
+                            </div>
+                        </div>
+
+                        <!-- Career Roadmap Tab -->
+                        <div id="career-roadmap" class="tab-panel">
+                            <h2>🗺️ Course to Career Roadmap</h2>
+                            <p>Get detailed career pathways from your chosen course to your dream job. Understand the
+                                skills, certifications, and experience needed for different career paths.</p>
+                            <div class="features-list">
+                                <div class="feature-item">
+                                    <h4>Step-by-step Career Progression Paths</h4>
+                                    <p>Clear roadmaps showing progression from entry-level to senior positions</p>
+                                </div>
+                                <div class="feature-item">
+                                    <h4>Skill Requirements Mapping</h4>
+                                    <p>Detailed breakdown of technical and soft skills needed for each career</p>
+                                </div>
+                                <div class="feature-item">
+                                    <h4>Industry Insights and Trends</h4>
+                                    <p>Stay updated with current industry trends and future growth prospects</p>
+                                </div>
+                                <div class="feature-item">
+                                    <h4>Salary Expectations and Growth</h4>
+                                    <p>Realistic salary expectations and growth potential for different careers</p>
+                                </div>
+                                <div class="feature-item">
+                                    <h4>Alternative Career Options</h4>
+                                    <p>Explore alternative and emerging career paths in your field of interest</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Entrance Exams Tab -->
+                        <div id="entrance-exams" class="tab-panel">
+                            <h2>📚 Entrance Examinations for Colleges</h2>
+                            <p>Complete guide to entrance examinations including preparation strategies, exam patterns,
+                                important dates, and application procedures.</p>
+                            <div class="features-list">
+                                <div class="feature-item">
+                                    <h4>Comprehensive Exam Database</h4>
+                                    <p>Access information about all major entrance exams across different fields</p>
+                                </div>
+                                
+                                <div class="feature-item">
+                                    <h4>Application Deadlines and Procedures</h4>
+                                    <p>Never miss important dates with our comprehensive application timeline</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- College councelling Tab -->
+                        <div id="college-cutoffs" class="tab-panel">
+                            <h2>📊 Courses</h2>
+                            <p>Access courses of your interest in government colleges and universities.</p>
+
+                            <div class="features-list">
+                                
+                                <div class="feature-item">
+                                    <h4>Colleges by location</h4>
+                                    <p>Find colleges in your desired place.</p>
+                                </div>
+                                <div class="feature-item">
+                                    <h4>Trending courses</h4>
+                                    <p>FInd courses which are currently in demand.</p>
+                                </div>
+
+                                
+
+                                <br>
+                            </div>        
+                            <h2>📊 Previous Years Cutoff</h2>
+                            <p>Access historical cutoff data for colleges and universities to make informed decisions
+                                about your applications and set realistic expectations.</p>
+                            <div class="features-list">
+                                
+                                <div class="feature-item">
+                                    <h4>Year-wise Cutoff Trends</h4>
+                                    <p>Track cutoff trends over multiple years to understand admission patterns</p>
+                                </div>
+                                <div class="feature-item">
+                                    <h4>College and Course-wise Data</h4>
+                                    <p>Detailed cutoff data for specific colleges and courses across India</p>
+                                </div>
+                                <div class="feature-item">
+                                    <h4>Category-wise Cutoff Analysis</h4>
+                                    <p>Comprehensive cutoff data for all categories including reserved quotas</p>
+                                </div>
+                                <div class="feature-item">
+                                    <h4>Admission Statistics</h4>
+                                    <p>Complete statistics including seats, applications, and admission ratios</p>
+                                </div>
+                               
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Page -->
+        <div id="contact" class="page">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p class="contact-intro">Get in touch with our education experts. We're here to help you navigate your
+                    academic journey.</p>
+
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <!-- <h2>Get Expert Guidance</h2>
+                        <div class="contact-item">
+                            <h3>📧 Email Support</h3>
+                            <p>support@NextStep.com</p>
+                        </div>
+                        <div class="contact-item">
+                            <h3>📞 Phone Support</h3>
+                            <p>+91 9876543210</p>
+                        </div>
+                        <div class="contact-item">
+                            <h3>🕒 Working Hours</h3>
+                            <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                        </div>
+                        <div class="contact-item">
+                            <h3>📍 Office Address</h3>
+                            <p>123 Education Lane, Learning City, India</p>
+                        </div> -->
+                    </div>
+
+                    <div class="contact-form-container">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required>
+                                <span class="error-message"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                                <span class="error-message"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone">
+                                <span class="error-message"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject *</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Select a topic</option>
+                                    <option value="stream-selection">Stream Selection Guidance</option>
+                                    <option value="career-counseling">Career Counseling</option>
+                                    <option value="entrance-exam">Entrance Exam Preparation</option>
+                                    <option value="college-admission">College Admission Guidance</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <span class="error-message"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" rows="4" required
+                                    placeholder="Tell us how we can help you..."></textarea>
+                                <span class="error-message"></span>
+                            </div>
+                            <button type="submit" class="submit-btn">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Login Page -->
+        <div id="login" class="page">
+            <div class="container">
+                <div class="login-container">
+                    <div class="login-form-wrapper">
+                        <h1>Login to NextStep</h1>
+                        <p class="login-intro">Access your personalized education dashboard</p>
+
+                        <form id="login-form" class="login-form">
+                            <div class="form-group">
+                                <label for="login-email">Email Address *</label>
+                                <input type="email" id="login-email" name="email" required>
+                                <span class="error-message"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="login-password">Password *</label>
+                                <input type="password" id="login-password" name="password" required>
+                                <span class="error-message"></span>
+                            </div>
+                            <div class="form-options">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="remember-me" name="remember">
+                                    <span class="checkmark"></span>
+                                    Remember me
+                                </label>
+                                <a href="#" class="forgot-password">Forgot Password?</a>
+                            </div>
+                            <button type="submit" class="login-btn-submit">Sign In</button>
+                        </form>
+
+                        <div class="login-footer">
+                            <p>Don't have an account? <a href="#" class="signup-link">Sign up here</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dashboard Page (exists but not accessible) -->
+        <!-- <div id="dashboard" class="page">
+            <div class="container">
+                <h1>Dashboard</h1>
+                <p>This page is currently not accessible.</p>
+            </div>
+        </div> -->
+    </main>
+
+    <script src=""></script>
+</body>
+
+</html>
